@@ -1,0 +1,7 @@
+torch
+torchvision
+efficientnet_pytorch
+matplotlib
+seaborn
+scikit-learn
+Pillow
